@@ -1,24 +1,24 @@
-# Getting Started with React App
+# Acura Manufacturer Parts
 
-### Website Name: 
+Order car parts, pay with Stripe and check payment status.
 
-**Acura Manufacturer Parts**
+[Website](https://car-manufacturer-65843.web.app/) · [App routes](src/App.js) · [Server repository](https://github.com/Salikur6/A12-car-manufacturer-parts-server)
 
-### Live website link: 
+- **Customers** can browse featured parts, choose a quantity, place an order and review its payment status and transaction ID in the dashboard.
+- **Administrators** have separate screens for users, orders and adding products.
+- The application uses Firebase for sign-in, JWTs for API access and Stripe for payments.
 
-[https://car-manufacturer-65843.web.app/](https://car-manufacturer-65843.web.app/)
+## Run locally
 
-### About Website:
+With Node.js and npm installed, run these commands from the repository root.
 
-This website contain some Manufacturer Parts. This website is for user and admin. User can see the Parts and blogs. Admin can add item, update item and delete any item.
+```sh
+npm install
+npm start
+```
 
-### Website Features
+This starts the frontend only. Sign-in and data access depend on the configured Firebase project and backend API. Checkout also requires Stripe.
 
-* Home page 6 items displayed for user.
-* A blogs page for beatiful articals.
-* Only admin has permit to go more page like All User, manage all orders, add a product.
-* Admin can manage item, update item by increase and decrease quantity.
-* Admin can add item and delete items. 
-* Implemented login system for authorising the Clients and order how much you need.
-* dashboard page they clients can order and pay for specific products. If paid, the client will see paid and TxnId.
-* Advanced payment using stripe, using dotenv for secure source code, for secure websites implement JWT.
+**Built with** React, Firebase, React Query, daisyUI and Stripe.
+
+[Salikur Islam](https://github.com/Salikur6)
